@@ -17,9 +17,9 @@ helps Excelsior JET:
   For instance, JavaFX Webkit is not included in the resulting package by default
   due to its size, but if the application used it during a Test Run, it gets included automatically.
 
-* Better optimize your application using the collected execution profile information
+* Better optimize your application using the collected execution profile information.
 
-To perform a Test Run, execute the following Maven command:
+To conduct a Test Run of a plain Java SE application, execute the following Maven command:
 
 ```
 mvn jet:testrun
@@ -55,31 +55,39 @@ You may also pass the arguments via the `jet.runArgs` system property as a comma
 (Use "`\`" to escape commas within arguments: `-Djet.runArgs="arg1,Hello\, World"` will be passed
 to your application as `arg1 "Hello, World"`.)
 
+The Test Run procedure for each of the other application types
+has its own peculiarities. Refer to the respective subsections for details:
+
+  * [Test Run for Tomcat Web Applications](Tomcat-Web-Applications#test-run)
+  * [Test Run for Dynamic Libraries](Invocation-Dynamic-Libraries#test-run)
+  * [Test Run for Windows Services](Windows-Services#test-run)
+
 
 ## Compilation
 
 The native build is performed in the `jet` subdirectory
-of the Maven `target` directory.
-First, the plugin copies the main application jar to `target/jet/build`,
-and copies all its run time dependencies to `target/jet/build/lib`.
+of the Maven ``target/`` directory.
+First, the plugin copies the main application jar to ``target/`/jet/build`,
+and copies all its run time dependencies to ``target/`/jet/build/lib`.
 Then it invokes the Excelsior JET AOT compiler to compile all those jars into a native executable.
 Upon success, it copies that executable and the required Excelsior JET Runtime files
-into the `target/jet/app` directory,
+into the ``target/`/jet/app` directory,
 binds the executable to that copy of the Runtime,
 and copies the contents of the `<packageFilesDir>` directory recursively
-to `target/jet/app`,
+to ``target/`/jet/app`,
 if applicable (see [Customizing Package Contents](Customizing-Package-Contents)).
 
 > Your natively compiled application is ready for distribution at this point: you may copy
-> the contents of the `target/jet/app` directory
+> the contents of the ``target/`/jet/app` directory
 > to another computer that has neither Excelsior JET nor
 > the Oracle JRE installed, and the executable should work as expected.
 
 
 ## Packaging
 
+Packaging occurs automatically upon successful compilation.
 By default, the plugin packs the contents of the
-`target/jet/app`
+``target/`/jet/app`
 directory into a zip archive named
 `${project.build.finalName}.zip`
 so as to aid single file re-distribution.

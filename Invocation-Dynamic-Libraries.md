@@ -20,7 +20,7 @@ Instead, you have to use the standard Java SE platform APIs, specifically the In
 and Java Native Interface (JNI).
 See `samples/Invocation` in your Excelsior JET installation directory for detailed examples.
 
-## Test Run for Dynamic Libraries
+## Test Run
 
 To test an invocation dynamic library, you may set
 a "test" `<mainClass>` in the plugin configuration. The `main` method of that class
