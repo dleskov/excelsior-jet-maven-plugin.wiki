@@ -118,7 +118,7 @@ Where:
 *  `<dependencies>` - list of other service names on which the service depends.
 
 Based on the above parameters, the plugin will create the `install.bat`/`uninstall.bat` scripts
-in the ``target/`/jet/app` directory to enable you to install and uninstall the service manually to test it.
+in the `target/jet/app` directory to enable you to install and uninstall the service manually to test it.
 If you opt for the `excelsior-installer` packaging type, the service will be registered automatically
 during package installation.
 

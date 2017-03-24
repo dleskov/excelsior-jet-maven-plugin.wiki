@@ -67,18 +67,18 @@ has its own peculiarities. Refer to the respective subsections for details:
 
 The native build is performed in the `jet` subdirectory
 of the Maven ``target/`` directory.
-First, the plugin copies the main application jar to ``target/`/jet/build`,
-and copies all its run time dependencies to ``target/`/jet/build/lib`.
+First, the plugin copies the main application jar to `target/jet/build`,
+and copies all its run time dependencies to `target/jet/build/lib`.
 Then it invokes the Excelsior JET AOT compiler to compile all those jars into a native executable.
 Upon success, it copies that executable and the required Excelsior JET Runtime files
-into the ``target/`/jet/app` directory,
+into the `target/jet/app` directory,
 binds the executable to that copy of the Runtime,
 and copies the contents of the `<packageFilesDir>` directory recursively
-to ``target/`/jet/app`,
+to ``target/jet/app``,
 if applicable (see [Customizing Package Contents](Customizing-Package-Contents)).
 
 > Your natively compiled application is ready for distribution at this point: you may copy
-> the contents of the ``target/`/jet/app` directory
+> the contents of the `target/jet/app` directory
 > to another computer that has neither Excelsior JET nor
 > the Oracle JRE installed, and the executable should work as expected.
 
@@ -87,8 +87,7 @@ if applicable (see [Customizing Package Contents](Customizing-Package-Contents))
 
 Packaging occurs automatically upon successful compilation.
 By default, the plugin packs the contents of the
-``target/`/jet/app`
-directory into a zip archive named
+`target/jet/app` directory into a zip archive named
 `${project.build.finalName}.zip`
 so as to aid single file re-distribution.
 
