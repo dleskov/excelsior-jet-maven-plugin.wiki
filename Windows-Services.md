@@ -12,6 +12,12 @@ using which it can be installed to/removed from the system. A service can be ins
 (to be launched at system bootstrap) or manual (to be activated later by a user
 through the start button in the Windows Control Panel/Services).
 
+## Contents
+
+  * [Adding Dependency on the Excelsior JET WinService API](#adding-dependency-on-the-excelsior-jet-winservice-api)
+  * [Windows Service Configuration](#windows-service-configuration)
+  * [Test Run](#test-run)
+
 
 ## Adding Dependency on the Excelsior JET WinService API
 

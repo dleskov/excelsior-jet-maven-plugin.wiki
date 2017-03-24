@@ -1,3 +1,11 @@
+## Contents
+
+  * [Configuration](#configuration)
+  * [Test Run](#test-run)
+
+
+## Configuration
+
 To create a dynamic library callable from applications written in a non-JVM language instead of a runnable executable,
 add the following Excelsior JET Maven plugin configuration:
 
