@@ -4,8 +4,10 @@
   * [Build Process](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Build-Process)
 
       - [Test Run](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Build-Process#test-run)
+      - [Profiling](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Build-Process#profiling)
       - [Compilation](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Build-Process#compilation)
       - [Packaging](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Build-Process#packaging)
+      - [Running](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Build-Process#running)
 
 **Compilation Settings:**
 
@@ -13,6 +15,7 @@
   * [Optimizations](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Optimization-Settings)
   * [Target Executable](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Target-Executable-Settings)
   * [Application Apperarance](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Application-Appearance)
+  * [Raw Compiler Options](https://github.com/excelsior-oss/excelsior-jet-maven-plugin/wiki/Raw-Compiler-Options)
 
 **Packaging Settings:**
 

@@ -54,7 +54,7 @@ add the following Excelsior JET Maven plugin configuration:
 <plugin>
 	<groupId>com.excelsiorjet</groupId>
 	<artifactId>excelsior-jet-maven-plugin</artifactId>
-	<version>0.9.5</version>
+	<version>1.1.0</version>
 	<configuration>
         <appType>windows-service</appType>
         <mainClass>*service-main*</mainClass>
@@ -140,3 +140,10 @@ so a fully functional Test Run is not available for Windows Services. However, i
 to add a `public static void main(String args[])` method to your Windows Service main class
 to test your basic application functionality with Test Run.
 
+## Profiling
+
+To enable PGO for a service, use the `jet:profile` Mojo.
+However, as the plugin cannot do the service install-start-stop-uninstall cycle automatically,
+it just creates a special profiling image at `target/jet/appToProfile`.
+You have to resort to some other means to install the service from that directory, start it,
+put under sufficient load to collect a representative profile, then stop the service and uninstall it.
